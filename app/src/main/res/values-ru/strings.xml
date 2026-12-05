@@ -1,0 +1,118 @@
+<resources>
+    <string name="app_name">OriginOS Toolkit</string>
+    <string name="app_tagline">Твики без root для Vivo / iQOO</string>
+
+    <string name="nav_dashboard">Панель управления</string>
+    <string name="nav_tweaks">Твики</string>
+    <string name="nav_refresh">Частота</string>
+    <string name="nav_debloat">Очистка</string>
+    <string name="nav_awesome">Обзор</string>
+    <string name="nav_settings">Настройки</string>
+
+    <string name="shizuku_title">Shizuku</string>
+    <string name="shizuku_running">Работает — команды будут выполняться от имени пользователя shell.</string>
+    <string name="shizuku_stopped">Не работает. Запустите Shizuku, затем предоставьте доступ этому приложению.</string>
+    <string name="shizuku_granted">Разрешение получено</string>
+    <string name="shizuku_denied">В разрешении отказано</string>
+    <string name="shizuku_request">Предоставить доступ</string>
+    <string name="shizuku_install">Установить Shizuku</string>
+    <string name="shizuku_help">Настройка без root</string>
+
+    <string name="settings_language_title">Язык</string>
+    <string name="settings_language_summary">Язык интерфейса. «Системный» использует настройку Android.</string>
+    <string name="settings_language_system">Системный</string>
+
+    <string name="action_apply">Применить</string>
+    <string name="action_revert">Отменить</string>
+    <string name="action_preview">Предпросмотр команд</string>
+    <string name="action_revert_all">Отменить всё</string>
+    <string name="action_copy">Копировать</string>
+    <string name="action_close">Закрыть</string>
+    <string name="action_apply_profile">Применить профиль</string>
+    <string name="action_enable">Включить</string>
+    <string name="action_disable">Выключить</string>
+
+    <string name="experimental_warning">Экспериментальные твики выполняют реальные команды, результат которых зависит от вашей сборки OriginOS. Прочтите примечания перед включением.</string>
+    <string name="high_risk_warning">Это твик с высоким риском. Точные команды показываются перед выполнением.</string>
+
+    <string name="journal_title">Журнал отмены</string>
+    <string name="journal_empty">Пока ничего не применено. Всё, что вы применяете, записывается здесь для точной отмены.</string>
+    <string name="panic_reset">Экстренный сброс</string>
+    <string name="panic_reset_summary">Восстановить заводскую плотность и размер окна, затем отменить все твики из журнала. Используйте, если интерфейс стал непригоден.</string>
+
+    <string name="overlay_off">Оверлей выкл.</string>
+    <string name="overlay_on">Оверлей вкл.</string>
+    <string name="refresh_watcher_off">Слежение за приложениями выкл.</string>
+    <string name="refresh_watcher_on">Слежение за приложениями вкл.</string>
+
+    <string name="channel_overlay_name">Оверлей частоты кадров</string>
+    <string name="channel_refresh_name">Частота обновления для приложений</string>
+    <string name="channel_generic_name">Инструментарий</string>
+
+    <string name="widget_refresh_title">Частота обновления</string>
+    <string name="widget_refresh_description">Максимум экрана с переключателем в один клик, который не требует Shizuku.</string>
+    <string name="widget_refresh_action_pin">Закрепить на максимуме</string>
+    <string name="widget_refresh_action_unpin">Назад к системе</string>
+    <string name="widget_refresh_action_blocked">Предоставить доступ к настройкам</string>
+    <string name="widget_refresh_summary">экран %1$s · мин %2$s</string>
+    <string name="widget_unit_hz">Гц</string>
+    <string name="widget_toolkit_description">Статус устройства, доступа и примененных твиков с первого взгляда.</string>
+    <string name="widget_toolkit_subtitle">%1$s · экран %2$s Гц</string>
+    <string name="widget_toolkit_stat_density">Плотность</string>
+    <string name="widget_toolkit_stat_panel">Экран</string>
+    <string name="widget_toolkit_stat_applied">Применено</string>
+    <string name="widget_access_shell">Доступ Shell</string>
+    <string name="widget_access_settings">Без Shizuku</string>
+    <string name="widget_access_none">Нет доступа</string>
+    <string name="widget_value_unknown">—</string>
+
+    <string name="channel_originisland_name">OriginIsland</string>
+    <string name="originisland_status_title">Поддержка устройства</string>
+    <string name="originisland_status_subtitle">Что этот телефон сделает с данными</string>
+    <string name="originisland_os_unknown">неизвестно</string>
+    <string name="originisland_status_supported">Это устройство vivo / iQOO. Островок вокруг выреза камеры должен отображать данные — если нет, ваша сборка OriginOS может не поддерживать это.</string>
+    <string name="originisland_status_unsupported">Не устройство vivo / iQOO. Данные отправляются как обычное уведомление и игнорируются системой — здесь нет островка для их отображения.</string>
+    <string name="originisland_preview_title">Предпросмотр (только форма, не реальный рендеринг)</string>
+    <string name="originisland_payload_title">Данные</string>
+    <string name="originisland_field_title">Заголовок</string>
+    <string name="originisland_field_content">Содержимое</string>
+    <string name="originisland_field_subtext">Подтекст (необязательно)</string>
+    <string name="originisland_template_title">Шаблон справа</string>
+    <string name="originisland_tpl_rhythm">Ритм</string>
+    <string name="originisland_tpl_progress">Прогресс</string>
+    <string name="originisland_tpl_loading">Загрузка</string>
+    <string name="originisland_tpl_text_icon">Текст + иконка</string>
+    <string name="originisland_tpl_icon_text">Иконка + текст</string>
+    <string name="originisland_tpl_capsule">Капсула</string>
+    <string name="originisland_progress_label">Прогресс: %1$d%%</string>
+    <string name="originisland_field_left">Текст слева (по умолчанию заголовок)</string>
+    <string name="originisland_field_right">Текст справа (по умолчанию содержимое)</string>
+    <string name="originisland_actions_title">Отправить</string>
+    <string name="originisland_send">Показать на островке</string>
+    <string name="originisland_cancel">Отключить</string>
+    <string name="originisland_actions_note">Отправляет одно уведомление с extras notification.superx.*, которые фреймворк OriginOS 6 превращает в островок. «Отключить» отправляет операцию плавного завершения перед отменой.</string>
+    <string name="originisland_credit">Протокол островка был реверс-инжинирен CunnyPlayground (theVakhovskeIsTaken), ветка originos-experimental. Аккуратно портирован сюда — см. docs/ORIGINISLAND.md.</string>
+
+    <string name="island_recast_title">Трансляция приложений на островок</string>
+    <string name="island_recast_switch">Транслировать уведомления выбранных приложений</string>
+    <string name="island_grant_listener">Предоставить доступ к уведомлениям</string>
+    <string name="island_tap_template">шаблон ›</string>
+    <string name="island_media_badge">медиа</string>
+    <string name="island_filter_all">Все</string>
+    <string name="island_filter_music">Музыка</string>
+    <string name="island_filter_navigation">Навигация</string>
+    <string name="island_template_pick_title">Шаблон</string>
+    <string name="island_close">Закрыть</string>
+    <string name="island_playground_title">Ручная трансляция</string>
+    <string name="island_field_title">Заголовок</string>
+    <string name="island_field_content">Содержимое</string>
+    <string name="island_tpl_rhythm">Ритм</string>
+    <string name="island_tpl_progress">Прогресс</string>
+    <string name="island_tpl_loading">Загрузка</string>
+    <string name="island_tpl_text_icon">Текст · иконка</string>
+    <string name="island_tpl_icon_text">Иконка · текст</string>
+    <string name="island_tpl_capsule">Капсула</string>
+    <string name="island_progress_value">%1$d%%</string>
+    <string name="island_send">Показать</string>
+    <string name="island_unmount">Отключить</string>
+</resources>
